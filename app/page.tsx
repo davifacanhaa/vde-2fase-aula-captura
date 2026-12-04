@@ -1,0 +1,68 @@
+import Image from 'next/image'
+import LeadForm from './lead-form'
+import { EVENTO } from './config'
+
+/* Data, hora e formato da aula ficam em app/config.ts (EVENTO).
+   Áreas do formulário também (AREAS). */
+
+const IconCalendar = () => (
+  <svg viewBox="0 0 24 24" fill="none" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><path d="M8 2v4m8-4v4" /><rect width="18" height="18" x="3" y="4" rx="2" /><path d="M3 10h18" /></svg>
+)
+const IconClock = () => (
+  <svg viewBox="0 0 24 24" fill="none" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></svg>
+)
+const IconLock = () => (
+  <svg viewBox="0 0 24 24" fill="none" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><rect width="18" height="11" x="3" y="11" rx="2" /><path d="M7 11V7a5 5 0 0 1 10 0v4" /></svg>
+)
+
+export default function Page() {
+  return (
+    <>
+      <div className="topbar">
+        <img src="/estrela.svg" alt="" aria-hidden="true" />
+        <span>Aula fechada · {EVENTO.data} às {EVENTO.hora}</span>
+        <img src="/estrela.svg" alt="" aria-hidden="true" />
+      </div>
+
+      <main>
+        <img className="bg-mark" src="/olho-2fase.svg" alt="" aria-hidden="true" />
+
+        <section className="hero" id="topo">
+          <div className="wrap">
+            <div className="hero-logo hero-in">
+              <Image src="/logo-2fase.svg" alt="Método VDE · OAB 2ª fase" width={198} height={56} priority />
+            </div>
+
+            <span className="hero-chip hero-in" style={{ '--delay': '0.08s' } as React.CSSProperties}>
+              <span className="live" />
+              Repescagem OAB
+            </span>
+
+            <h1 className="hero-in" style={{ '--delay': '0.14s' } as React.CSSProperties}>
+              <span className="grad-text">Inscreva-se gratuitamente</span> para participar da aula fechada de 2ª fase do <span className="grad-text">Método&nbsp;VDE!</span>
+            </h1>
+
+            <p className="hero-sub hero-in" style={{ '--delay': '0.22s' } as React.CSSProperties}>
+              Ainda dá tempo de ser aprovado com a repescagem, clique no botão abaixo e receba seu ingresso para a aula no dia <b>{EVENTO.data} às {EVENTO.hora}</b>.
+            </p>
+
+            <div className="hero-meta hero-in" style={{ '--delay': '0.3s' } as React.CSSProperties}>
+              <span className="meta"><IconCalendar />{EVENTO.data}</span>
+              <span className="meta"><IconClock />{EVENTO.hora}</span>
+              <span className="meta"><IconLock />{EVENTO.formato}</span>
+            </div>
+
+            <div className="capture hero-in" id="inscricao" style={{ '--delay': '0.38s' } as React.CSSProperties}>
+              <p className="capture-title">Garanta seu ingresso gratuito</p>
+              <LeadForm />
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer className="site">
+        <div className="wrap">© {new Date().getFullYear()} Método VDE · Todos os direitos reservados</div>
+      </footer>
+    </>
+  )
+}
