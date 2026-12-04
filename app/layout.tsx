@@ -12,12 +12,12 @@ const poppins = Poppins({
 export const metadata: Metadata = {
   title: 'Método VDE 2ª Fase | Aula fechada e gratuita 07/12',
   description:
-    'Inscreva-se gratuitamente na aula fechada de 2ª fase do Método VDE, no dia 07/12 às 20h. Ainda dá tempo de ser aprovado com a repescagem.',
+    'Descubra como resolver a peça mais cobrada da sua 2ª fase. Aula fechada e gratuita do Método VDE no dia 07/12 às 20h, para quem vai pela repescagem.',
   icons: { icon: '/olho-2fase.svg' },
   openGraph: {
     title: 'Método VDE 2ª Fase | Aula fechada e gratuita 07/12',
     description:
-      'Ainda dá tempo de ser aprovado com a repescagem. Aula fechada de 2ª fase no dia 07/12 às 20h.',
+      'Descubra como resolver a peça mais cobrada da sua 2ª fase. Aula fechada no dia 07/12 às 20h.',
     locale: 'pt_BR',
     type: 'website',
   },

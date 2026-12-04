@@ -117,6 +117,16 @@ h1, h2, h3 { font-weight: 500; color: var(--ink); letter-spacing: -0.01em; text-
   box-shadow: 0 0 0 1px rgba(90,0,159,.06), 0 30px 60px -28px rgba(90, 0, 159, 0.38);
   scroll-margin-top: 20px;
 }
+/* flag "Repescagem" pendurada no canto do card do formulário */
+.flag {
+  position: absolute; top: -13px; right: 18px; z-index: 2;
+  display: inline-flex; align-items: center; gap: 5px;
+  background: var(--grad); color: #fff; border-radius: 8px 8px 8px 2px;
+  font-size: 11px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase;
+  padding: 5px 10px 5px 8px; box-shadow: 0 8px 18px -8px rgba(90, 0, 159, .6);
+  transform: rotate(2deg);
+}
+.flag svg { width: 12px; height: 12px; stroke: #fff; flex: none; }
 /* aba superior em gradiente, como os cards do site */
 .capture::before {
   content: ''; position: absolute; top: 0; left: 24px; right: 24px; height: 4px;
@@ -157,7 +167,7 @@ h1, h2, h3 { font-weight: 500; color: var(--ink); letter-spacing: -0.01em; text-
 .pick.open .pick-btn, .pick-btn:focus-visible { outline: none; border-color: var(--roxo); box-shadow: 0 0 0 3px var(--roxo-soft); background: #fff; }
 .pick.open .chev { transform: rotate(180deg); }
 .pick.invalid .pick-btn { border-color: #d64545; box-shadow: 0 0 0 3px rgba(214, 69, 69, .12); }
-.pick-hidden { position: absolute; left: 50%; bottom: 0; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
+.field .pick-hidden { position: absolute; left: 24px; bottom: 0; width: 1px; height: 1px; padding: 0; border: 0; opacity: 0; pointer-events: none; }
 .pick-list {
   position: absolute; z-index: 20; left: 0; right: 0; top: calc(100% + 8px);
   list-style: none; background: #fff; border-radius: 16px; padding: 6px;

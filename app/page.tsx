@@ -38,11 +38,11 @@ export default function Page() {
 
 
             <h1 className="hero-in" style={{ '--delay': '0.08s' } as React.CSSProperties}>
-              <span className="grad-text">Inscreva-se gratuitamente</span> para participar da aula fechada de 2ª fase do <span className="grad-text">Método&nbsp;VDE!</span>
+              Descubra como resolver a <span className="grad-text">peça mais cobrada</span> da sua <span className="grad-text">2ª&nbsp;fase!</span>
             </h1>
 
             <p className="hero-sub hero-in" style={{ '--delay': '0.22s' } as React.CSSProperties}>
-              Ainda dá tempo de ser aprovado com a repescagem, clique no botão abaixo e receba seu ingresso para a aula no dia <b>{EVENTO.data} às {EVENTO.hora}</b>.
+              Clique no botão abaixo e receba seu ingresso para a <b>aula fechada no dia {EVENTO.data}</b>.
             </p>
 
             <div className="hero-meta hero-in" style={{ '--delay': '0.3s' } as React.CSSProperties}>
@@ -52,6 +52,10 @@ export default function Page() {
             </div>
 
             <div className="capture hero-in" id="inscricao" style={{ '--delay': '0.38s' } as React.CSSProperties}>
+              <span className="flag">
+                <svg viewBox="0 0 24 24" fill="none" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round"><path d="M4 22V4a1 1 0 0 1 .4-.8A6 6 0 0 1 8 2c3 0 5 2 7.33 2q2 0 3.67-.8a1 1 0 0 1 1.4.9v9.5a1 1 0 0 1-.4.8 6 6 0 0 1-3.6 1.2c-3 0-5-2-7.33-2q-2 0-3.67.8" /></svg>
+                Repescagem
+              </span>
               <p className="capture-title">Garanta seu ingresso gratuito</p>
               <LeadForm />
               <div className="seats" style={{ '--pct': `${INGRESSOS_PREENCHIDOS}%` } as React.CSSProperties}>
