@@ -2,7 +2,8 @@
 
 import { useState } from 'react'
 import { useRouter } from 'next/navigation'
-import { AREAS, postLead, saveLead } from './config'
+import { postLead, saveLead } from './config'
+import AreaSelect from './area-select'
 
 /* Máscara de telefone BR: (00) 00000-0000, aceitando fixo (00) 0000-0000.
    Autopreenchimento com +55 na frente perde o código do país. */
@@ -73,12 +74,7 @@ export default function LeadForm({ cta = 'Quero meu ingresso gratuito' }: { cta?
 
       <div className="field">
         <label htmlFor="area">Área de 2ª fase</label>
-        <select id="area" name="area" required defaultValue="">
-          <option value="" disabled>Selecione a sua área</option>
-          {AREAS.map((a) => (
-            <option key={a} value={a}>{a}</option>
-          ))}
-        </select>
+        <AreaSelect />
       </div>
 
       <button type="submit" className="btn btn-primary btn-block" disabled={status === 'sending'}>

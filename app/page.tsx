@@ -5,6 +5,9 @@ import { EVENTO } from './config'
 /* Data, hora e formato da aula ficam em app/config.ts (EVENTO).
    Áreas do formulário também (AREAS). */
 
+/** Porcentagem mostrada na barra de ingressos do formulário */
+const INGRESSOS_PREENCHIDOS = 90
+
 const IconCalendar = () => (
   <svg viewBox="0 0 24 24" fill="none" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><path d="M8 2v4m8-4v4" /><rect width="18" height="18" x="3" y="4" rx="2" /><path d="M3 10h18" /></svg>
 )
@@ -19,9 +22,9 @@ export default function Page() {
   return (
     <>
       <div className="topbar">
-        <img src="/estrela.svg" alt="" aria-hidden="true" />
-        <span>Aula fechada · {EVENTO.data} às {EVENTO.hora}</span>
-        <img src="/estrela.svg" alt="" aria-hidden="true" />
+        <img src="/estrela-amarela.svg" alt="" aria-hidden="true" />
+        <span>Aula fechada · <b>{EVENTO.data} às {EVENTO.hora}</b></span>
+        <img src="/estrela-amarela.svg" alt="" aria-hidden="true" />
       </div>
 
       <main>
@@ -33,13 +36,9 @@ export default function Page() {
               <Image src="/logo-2fase.svg" alt="Método VDE · OAB 2ª fase" width={198} height={56} priority />
             </div>
 
-            <span className="hero-chip hero-in" style={{ '--delay': '0.08s' } as React.CSSProperties}>
-              <span className="live" />
-              Repescagem OAB
-            </span>
 
-            <h1 className="hero-in" style={{ '--delay': '0.14s' } as React.CSSProperties}>
-              <span className="grad-text">Inscreva-se gratuitamente</span> para participar da aula fechada de 2ª fase do <span className="grad-text">Método&nbsp;VDE!</span>
+            <h1 className="hero-in" style={{ '--delay': '0.08s' } as React.CSSProperties}>
+              <span className="grad-text">Inscreva-se gratuitamente</span> para participar da <span className="mark">aula&nbsp;fechada</span> de 2ª fase do <span className="grad-text">Método&nbsp;VDE!</span>
             </h1>
 
             <p className="hero-sub hero-in" style={{ '--delay': '0.22s' } as React.CSSProperties}>
@@ -54,6 +53,14 @@ export default function Page() {
 
             <div className="capture hero-in" id="inscricao" style={{ '--delay': '0.38s' } as React.CSSProperties}>
               <p className="capture-title">Garanta seu ingresso gratuito</p>
+              <div className="seats" style={{ '--pct': `${INGRESSOS_PREENCHIDOS}%` } as React.CSSProperties}>
+                <div className="seats-top">
+                  <b>Ingressos preenchidos</b>
+                  <strong>{INGRESSOS_PREENCHIDOS}%</strong>
+                </div>
+                <div className="seats-bar" role="progressbar" aria-valuenow={INGRESSOS_PREENCHIDOS} aria-valuemin={0} aria-valuemax={100} aria-label="Ingressos preenchidos"><span /></div>
+                <p className="seats-note">Restam poucos ingressos para a aula fechada.</p>
+              </div>
               <LeadForm />
             </div>
           </div>

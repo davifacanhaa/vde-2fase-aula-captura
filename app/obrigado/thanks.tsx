@@ -29,28 +29,6 @@ export default function Thanks() {
         Iniciar conversa no WhatsApp
       </a>
       <p className="thanks-note">Sem essa mensagem, o seu ingresso não chega até você.</p>
-
-      <div className="thanks-list">
-        <div className="thanks-item">
-          <span className="n">1</span>
-          <span><b>Inscrição na aula</b> confirmada</span>
-          <span className="ok">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12" /></svg>
-          </span>
-        </div>
-        <div className="thanks-item">
-          <span className="n">2</span>
-          <span><b>Pesquisa</b> respondida</span>
-          <span className="ok">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12" /></svg>
-          </span>
-        </div>
-        <div className="thanks-item pending">
-          <span className="n">3</span>
-          <span><b>Mensagem no WhatsApp</b> pra receber o seu ingresso</span>
-          <span className="dot" />
-        </div>
-      </div>
     </div>
   )
 }
