@@ -53,6 +53,7 @@ export default function Page() {
 
             <div className="capture hero-in" id="inscricao" style={{ '--delay': '0.38s' } as React.CSSProperties}>
               <p className="capture-title">Garanta seu ingresso gratuito</p>
+              <LeadForm />
               <div className="seats" style={{ '--pct': `${INGRESSOS_PREENCHIDOS}%` } as React.CSSProperties}>
                 <div className="seats-top">
                   <b>Ingressos preenchidos</b>
@@ -61,7 +62,6 @@ export default function Page() {
                 <div className="seats-bar" role="progressbar" aria-valuenow={INGRESSOS_PREENCHIDOS} aria-valuemin={0} aria-valuemax={100} aria-label="Ingressos preenchidos"><span /></div>
                 <p className="seats-note">Restam poucos ingressos para a aula fechada.</p>
               </div>
-              <LeadForm />
             </div>
           </div>
         </section>
