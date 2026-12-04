@@ -22,9 +22,9 @@ export default function Page() {
   return (
     <>
       <div className="topbar">
-        <img src="/estrela-amarela.svg" alt="" aria-hidden="true" />
+        <img src="/estrela.svg" alt="" aria-hidden="true" />
         <span>Aula fechada · <b>{EVENTO.data} às {EVENTO.hora}</b></span>
-        <img src="/estrela-amarela.svg" alt="" aria-hidden="true" />
+        <img src="/estrela.svg" alt="" aria-hidden="true" />
       </div>
 
       <main>
@@ -38,7 +38,7 @@ export default function Page() {
 
 
             <h1 className="hero-in" style={{ '--delay': '0.08s' } as React.CSSProperties}>
-              <span className="grad-text">Inscreva-se gratuitamente</span> para participar da <span className="mark">aula&nbsp;fechada</span> de 2ª fase do <span className="grad-text">Método&nbsp;VDE!</span>
+              <span className="grad-text">Inscreva-se gratuitamente</span> para participar da aula fechada de 2ª fase do <span className="grad-text">Método&nbsp;VDE!</span>
             </h1>
 
             <p className="hero-sub hero-in" style={{ '--delay': '0.22s' } as React.CSSProperties}>
